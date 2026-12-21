@@ -35,6 +35,7 @@
 </div>
 ---
 
+
 ### `whoami` — The Unfiltered Lore
 
 ```yaml
@@ -46,3 +47,13 @@ Robotics: Robocon 2027 — ROS & Simulation Dept
 Music: Drummer @ NIT Surat Official Music Band
 Status: Shipping code, breaking sims, keeping the tempo.
 Campus_Side_Quests: Exec @ ACM & E-Cell (FnD) | Ex-MUNer (High Commendation, Verbal Mention) | Anchor | Live Drummer (Shamiyana)
+```
+<div>
+  Lets Give a look to my Contributions:
+  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/roshanhere-dev/roshanhere-dev/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/roshanhere-dev/roshanhere-dev/output/github-contribution-grid-snake.svg" />
+  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/roshanhere-dev/roshanhere-dev/output/github-contribution-grid-snake.svg" />
+</picture>
+</div>
